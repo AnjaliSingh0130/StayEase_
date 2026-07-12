@@ -1,0 +1,137 @@
+/* =========================================================
+   StayEase — Custom Styles (on top of Bootstrap 5)
+   ========================================================= */
+
+:root {
+  --se-primary: #2f6fed;
+  --se-primary-dark: #1e4fb8;
+  --se-accent: #ff5a5f;
+  --se-bg: #f7f9fc;
+}
+
+body {
+  background-color: var(--se-bg);
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: var(--se-primary) !important;
+}
+
+.btn-primary {
+  background-color: var(--se-primary);
+  border-color: var(--se-primary);
+}
+
+.btn-primary:hover {
+  background-color: var(--se-primary-dark);
+  border-color: var(--se-primary-dark);
+}
+
+/* ---- Property Cards ---- */
+.property-card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 100%;
+}
+
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.property-card img {
+  height: 180px;
+  object-fit: cover;
+  width: 100%;
+  background-color: #e9ecef;
+}
+
+.property-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.gender-badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+}
+
+.price-tag {
+  font-weight: 700;
+  color: var(--se-primary);
+  font-size: 1.1rem;
+}
+
+.rating-stars {
+  color: #f5b301;
+  font-size: 0.9rem;
+}
+
+/* ---- Shortlist button (React mount point) ---- */
+.shortlist-root button {
+  border: 1px solid var(--se-accent);
+  background: #fff;
+  color: var(--se-accent);
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.shortlist-root button.active {
+  background: var(--se-accent);
+  color: #fff;
+}
+
+/* ---- Filter bar ---- */
+.filter-bar {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ---- Auth pages (login / register) ---- */
+.auth-card {
+  max-width: 420px;
+  margin: 4rem auto;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ---- Property detail page ---- */
+.detail-hero {
+  height: 320px;
+  object-fit: cover;
+  border-radius: 14px;
+  width: 100%;
+  background-color: #e9ecef;
+}
+
+.amenity-pill {
+  display: inline-block;
+  background: #eef3ff;
+  color: var(--se-primary-dark);
+  border-radius: 20px;
+  padding: 0.3rem 0.8rem;
+  margin: 0.2rem;
+  font-size: 0.85rem;
+}
+
+#loading-spinner {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 0;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #6c757d;
+}
